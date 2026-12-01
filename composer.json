@@ -12,7 +12,7 @@
     }
   },
   "extra": {
-    "handle": "queue-monitor",
+    "handle": "brikdigital-queue-monitor",
     "name": "Queue Monitor",
     "developer": "brikdigital",
     "documentationUrl": "",

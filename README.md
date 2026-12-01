@@ -26,5 +26,5 @@ cd /path/to/my-project.test
 composer require brikdigital/craft-queue-monitor
 
 # tell Craft to install the plugin
-./craft plugin/install queue-monitor
+./craft plugin/install brikdigital-queue-monitor
 ```
